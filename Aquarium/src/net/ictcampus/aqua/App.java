@@ -10,3 +10,4 @@ public class App {
 	}
 
 }
+    public void schlafen() { System.out.println(name + " schläft."); }
